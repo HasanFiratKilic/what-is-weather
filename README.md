@@ -73,7 +73,7 @@ görmelerini sağlar. OpenWeatherMap API entegrasyonu sayesinde gerçek zamanlı
 ## Ekran Görüntüsü
 
   
-- Ana ekran görünümü: screenshots/home.pn
+![Ekran Görüntüsü](https://github.com/HasanFiratKilic/what-is-weather/blob/main/weather.png?raw=true)
 
   
 
