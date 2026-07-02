@@ -1,0 +1,31 @@
+.container {
+  width: 100%;
+  max-width: 1180px;
+  min-height: 80vh;
+  display: grid;
+  grid-template-columns: minmax(320px, 1.6fr) minmax(300px, 1fr);
+  gap: 26px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 34px;
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.16);
+  backdrop-filter: blur(16px);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

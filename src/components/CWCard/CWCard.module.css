@@ -1,0 +1,61 @@
+.container {
+  width: 100%;
+  background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+  border-radius: 34px;
+  padding: 28px;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.14);
+  color: #0f172a;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2rem, 2.6vw, 3.2rem);
+  line-height: 1.05;
+}
+
+.bodyContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.animation {
+  width: min(260px, 100%);
+  margin: 0 auto;
+}
+
+.bottumBody {
+  width: 100%;
+}
+
+.stats {
+  width: 100%;
+  display: grid;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.84);
+  border-radius: 28px;
+  padding: 18px;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.06);
+}
+
+.statRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  padding-bottom: 4px;
+}
+
+.statRow:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.value {
+  font-weight: 700;
+}
